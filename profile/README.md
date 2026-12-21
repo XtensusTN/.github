@@ -69,16 +69,4 @@ Xtensus sert des clients et des partenaires à travers les secteurs et les géog
 
 ---
 
-## 🤝 Rejoignez-Nous
-
-Nous sommes toujours à la recherche de personnes passionnées et talentueuses qui partagent nos valeurs et souhaitent avoir un impact.
-
-### Carrières
-Intéressé(e) par rejoindre l'équipe Xtensus ? Visitez notre page carrières ou contactez-nous à **[careers@xtensus.com]**.
-
-### Partenariats
-Nous croyons au pouvoir de la collaboration. Si vous souhaitez établir un partenariat avec nous, contactez-nous à **[partners@xtensus.com]**.
-
----
-
 © 2025 Xtensus. Tous droits réservés.
